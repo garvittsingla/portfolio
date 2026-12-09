@@ -1,7 +1,8 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Gloria_Hallelujah } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { SITE_META, SITE_URL } from "@/lib/site-config";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,26 +20,66 @@ const handwriting = Gloria_Hallelujah({
   weight: "400",
 });
 
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#fdfbf7" },
+    { media: "(prefers-color-scheme: dark)", color: "#090a0f" },
+  ],
+};
+
 export const metadata: Metadata = {
-  title: "Garvit Singla — Software Engineer & Builder",
-  description:
-    "Personal portfolio of Garvit Singla (@garvittsingla). Systems programmer, C/C++, Rust, graphics, and software engineer.",
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: SITE_META.title,
+    template: `%s — ${SITE_META.name}`,
+  },
+  description: SITE_META.description,
+  applicationName: SITE_META.siteName,
   keywords: [
     "Garvit Singla",
     "garvittsingla",
+    "garvitsinglaa",
     "Software Engineer",
     "Systems Programming",
     "C++",
     "Rust",
     "Graphics",
+    "Network Protocols",
   ],
-  authors: [{ name: "Garvit Singla", url: "https://github.com/garvittsingla" }],
+  authors: [
+    { name: SITE_META.name, url: SITE_URL },
+    { name: SITE_META.name, url: SITE_META.githubUrl },
+  ],
+  creator: SITE_META.name,
+  publisher: SITE_META.name,
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
   openGraph: {
-    title: "Garvit Singla — Software Engineer",
-    description: "Systems programming, C/C++, Rust, graphics, and software engineering.",
-    url: "https://github.com/garvittsingla",
-    siteName: "Garvit Singla Portfolio",
+    title: SITE_META.title,
+    description: SITE_META.description,
+    url: "/",
+    siteName: SITE_META.siteName,
+    locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_META.title,
+    description: SITE_META.description,
+    site: SITE_META.xHandle,
+    creator: SITE_META.xHandle,
   },
   icons: {
     icon: [
@@ -47,6 +88,34 @@ export const metadata: Metadata = {
     ],
     apple: "/apple-icon.png",
   },
+};
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      name: SITE_META.name,
+      url: SITE_URL,
+      image: `${SITE_URL}/opengraph-image`,
+      jobTitle: "Software Engineer",
+      sameAs: [SITE_META.githubUrl, SITE_META.xUrl, SITE_META.linkedinUrl],
+      knowsAbout: [
+        "Systems Programming",
+        "C",
+        "C++",
+        "Rust",
+        "Computer Graphics",
+        "Network Protocols",
+      ],
+    },
+    {
+      "@type": "WebSite",
+      name: SITE_META.siteName,
+      url: SITE_URL,
+      description: SITE_META.description,
+    },
+  ],
 };
 
 const themeInitScript = `
@@ -83,6 +152,10 @@ export default function RootLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
       </head>
       <body className="min-h-full flex flex-col font-sans">
         <ThemeProvider>{children}</ThemeProvider>

@@ -28,6 +28,8 @@ error_on_missing_language = false
 index_format = "fuse_json"
 
 [extra]
+site_url = "https://garvitsingla.in"
+twitter_handle = "@garvitsinglaa"
 accent_color = "#2563eb"
 accent_color_dark = "#60a5fa"
 styles = ["portfolio-theme.css"]
