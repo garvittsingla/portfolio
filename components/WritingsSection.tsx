@@ -1,5 +1,6 @@
 "use client";
 
+import { SnowEdge } from "./snow/SnowEdge";
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import {
@@ -184,6 +185,7 @@ export function WritingsSection() {
 
       {/* NOTEBOOK ARTICLE LEDGER */}
       <div className="relative overflow-hidden rounded-2xl border border-[#e7e1d0] bg-[#faf7ee]/95 shadow-[0_10px_30px_rgba(0,0,0,.06)] dark:border-neutral-800/90 dark:bg-[#12131a]/95 dark:shadow-[0_14px_38px_rgba(0,0,0,.35)] sm:rounded-3xl">
+        <SnowEdge />
         {/* Archival paper noise & subtle dot pattern */}
         <div
           aria-hidden="true"

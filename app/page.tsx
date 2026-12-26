@@ -1,5 +1,6 @@
 "use client";
 
+import { WinterSnow } from "@/components/snow/WinterSnow";
 import React, { useEffect } from "react";
 import { DotGridBackground } from "@/components/DotGridBackground";
 import { FloatingNavbar } from "@/components/FloatingNavbar";
@@ -37,6 +38,7 @@ export default function Home() {
 
       {/* Top Navbar that shrinks into a floating glassmorphic pill on scroll */}
       <FloatingNavbar />
+      <WinterSnow />
 
       {/* Main Content Area */}
       <main className="w-full flex-1 pt-[12vh] sm:pt-[14vh]">
@@ -45,7 +47,7 @@ export default function Home() {
           <NotebookIntro />
         </div>
 
-        <ScrollReveal delay={50}>
+        <ScrollReveal delay={50} threshold={0.025}>
           <ProjectsSection />
         </ScrollReveal>
 

@@ -29,12 +29,13 @@ interface StoreState {
   backgroundStyle: BackgroundStyle;
 }
 
-let store: StoreState = {
+const serverSnapshot: StoreState = {
   theme: "light",
   dotConfig: DEFAULT_LIGHT_CONFIG,
   backgroundStyle: "lined",
 };
 
+let store = serverSnapshot;
 let isInitialized = false;
 
 function initStoreIfNeeded() {
@@ -86,11 +87,7 @@ function getSnapshot(): StoreState {
 }
 
 function getServerSnapshot(): StoreState {
-  return {
-    theme: "light",
-    dotConfig: DEFAULT_LIGHT_CONFIG,
-    backgroundStyle: "lined",
-  };
+  return serverSnapshot;
 }
 
 function persistStore() {

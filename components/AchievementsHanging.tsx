@@ -1,5 +1,6 @@
 "use client";
 
+import { SnowEdge } from "./snow/SnowEdge";
 import React, { useMemo } from "react";
 import Image from "next/image";
 import { ArrowUpRight, Award, Trophy } from "lucide-react";
@@ -215,6 +216,7 @@ function AchievementCardItem({ item }: { item: Achievement }) {
         dark:border-neutral-800/90 dark:bg-[#12131a]/95 dark:shadow-[0_14px_38px_rgba(0,0,0,0.45)]
         transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_16px_36px_rgba(100,70,30,0.12)] dark:hover:shadow-[0_20px_45px_rgba(0,0,0,0.6)]"
     >
+      <SnowEdge />
       {/* 1. Subtle Paper Dot Grid */}
       <div
         aria-hidden="true"

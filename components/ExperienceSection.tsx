@@ -1,5 +1,6 @@
 "use client";
 
+import { SnowEdge } from "./snow/SnowEdge";
 import React, { useState } from "react";
 import Image from "next/image";
 import { ChevronDown, MapPin } from "lucide-react";
@@ -51,6 +52,7 @@ export function ExperienceSection() {
       </div>
 
       <div className="relative overflow-hidden rounded-2xl border border-[#e7e1d0] bg-[#faf7ee]/95 shadow-[0_10px_30px_rgba(0,0,0,.06)] dark:border-neutral-800/90 dark:bg-[#12131a]/95 dark:shadow-[0_14px_38px_rgba(0,0,0,.35)] sm:rounded-3xl">
+        <SnowEdge />
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 opacity-[.16] dark:opacity-[.08]" style={{ backgroundImage: "radial-gradient(#000 0.4px, transparent 0.4px)", backgroundSize: "4px 4px" }} />
         <div className="relative">
           {experience.map((item, index) => {

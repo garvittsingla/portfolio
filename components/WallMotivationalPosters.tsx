@@ -1,5 +1,6 @@
 "use client";
 
+import { SnowEdge } from "./snow/SnowEdge";
 import React, { useState, useEffect, useCallback } from "react";
 import Image from "next/image";
 import { X } from "lucide-react";
@@ -356,6 +357,7 @@ export function WallMotivationalPosters() {
                 }}
                 title={poster.name}
               >
+                <SnowEdge inset={1} />
                 {/* Photo frame with paper border & realistic shadow */}
                 <div
                   className="relative overflow-hidden rounded-xs p-1 transition-shadow duration-300"

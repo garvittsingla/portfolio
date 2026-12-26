@@ -1,5 +1,6 @@
 "use client";
 
+import { SnowEdge } from "./snow/SnowEdge";
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import Image from "next/image";
 import rough from "roughjs";
@@ -468,6 +469,7 @@ export function GithubContributionsSticky() {
               : "1px solid rgba(195, 155, 100, 0.45)",
           }}
         >
+          <SnowEdge />
           {/* 1. FAINT VINTAGE SURVEYOR / ARCHIVAL LEDGER GRID PATTERN */}
           <div
             className="absolute inset-0 pointer-events-none rounded-2xl sm:rounded-3xl opacity-60 dark:opacity-30"

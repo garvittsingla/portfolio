@@ -1,5 +1,6 @@
 "use client";
 
+import { SnowEdge } from "./snow/SnowEdge";
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import Image from "next/image";
 import { RotateCcw, Volume2, VolumeX } from "lucide-react";
@@ -316,6 +317,7 @@ export function NotebookIntro() {
               ring-1 ring-black/10 dark:ring-white/15
               bg-white dark:bg-neutral-800"
           >
+            <SnowEdge inset={0} />
             {/* GitHub Avatar */}
             <div className="relative w-20 h-20 sm:w-24 sm:h-24 overflow-hidden">
               <Image

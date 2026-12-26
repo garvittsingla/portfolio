@@ -1,5 +1,6 @@
 "use client";
 
+import { SnowEdge } from "./snow/SnowEdge";
 import React, { useEffect, useMemo, useState, useRef } from "react";
 import rough from "roughjs";
 import { ExternalLink, Flame, Trophy } from "lucide-react";
@@ -538,6 +539,7 @@ export function LeetCodeStats() {
               : "1px solid rgba(195, 155, 100, 0.45)",
           }}
         >
+          <SnowEdge />
           {/* 1. FAINT VINTAGE SURVEYOR / ARCHIVAL LEDGER GRID PATTERN */}
           <div
             className="absolute inset-0 pointer-events-none rounded-2xl sm:rounded-3xl opacity-60 dark:opacity-30"

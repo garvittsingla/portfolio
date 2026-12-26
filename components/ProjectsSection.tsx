@@ -1,5 +1,6 @@
 "use client";
 
+import { SnowEdge } from "./snow/SnowEdge";
 import React, { useState, useRef } from "react";
 import Link from "next/link";
 import {
@@ -136,6 +137,7 @@ export function ProjectsSection() {
             PROJECT 1: GRUBER 🕊️
             ════════════════════════════════════════════════════════════ */}
         <article className="group relative flex flex-col justify-between overflow-hidden rounded-2xl sm:rounded-3xl border border-[#e7e1d0] bg-[#faf7ee]/95 p-4 sm:p-5 shadow-[0_8px_24px_rgba(0,0,0,0.05)] transition-all duration-300 hover:shadow-[0_14px_36px_rgba(0,0,0,0.09)] dark:border-neutral-800/90 dark:bg-[#12131a]/95 dark:shadow-[0_12px_32px_rgba(0,0,0,0.35)]">
+          <SnowEdge />
           {/* Washi tape accent on corner */}
           <div
             aria-hidden="true"
@@ -226,6 +228,7 @@ export function ProjectsSection() {
             PROJECT 2: TYPERUSH 🪐
             ════════════════════════════════════════════════════════════ */}
         <article className="group relative flex flex-col justify-between overflow-hidden rounded-2xl sm:rounded-3xl border border-[#e7e1d0] bg-[#faf7ee]/95 p-4 sm:p-5 shadow-[0_8px_24px_rgba(0,0,0,0.05)] transition-all duration-300 hover:shadow-[0_14px_36px_rgba(0,0,0,0.09)] dark:border-neutral-800/90 dark:bg-[#12131a]/95 dark:shadow-[0_12px_32px_rgba(0,0,0,0.35)]">
+          <SnowEdge />
           {/* Washi tape accent on corner */}
           <div
             aria-hidden="true"
@@ -307,6 +310,7 @@ export function ProjectsSection() {
             PROJECT 3: NSLOOKUP FROM SCRATCH
             ════════════════════════════════════════════════════════════ */}
         <article className="group relative flex flex-col justify-between overflow-hidden rounded-2xl sm:rounded-3xl border border-[#e7e1d0] bg-[#faf7ee]/95 p-4 sm:p-5 shadow-[0_8px_24px_rgba(0,0,0,0.05)] transition-all duration-300 hover:shadow-[0_14px_36px_rgba(0,0,0,0.09)] dark:border-neutral-800/90 dark:bg-[#12131a]/95 dark:shadow-[0_12px_32px_rgba(0,0,0,0.35)]">
+          <SnowEdge />
           {/* Washi tape accent on corner */}
           <div
             aria-hidden="true"
@@ -412,6 +416,7 @@ export function ProjectsSection() {
             PROJECT 4: CCP (CAMPUS CAPTIVE PORTAL) ⚡
             ════════════════════════════════════════════════════════════ */}
         <article className="group relative flex flex-col justify-between overflow-hidden rounded-2xl sm:rounded-3xl border border-[#e7e1d0] bg-[#faf7ee]/95 p-4 sm:p-5 shadow-[0_8px_24px_rgba(0,0,0,0.05)] transition-all duration-300 hover:shadow-[0_14px_36px_rgba(0,0,0,0.09)] dark:border-neutral-800/90 dark:bg-[#12131a]/95 dark:shadow-[0_12px_32px_rgba(0,0,0,0.35)]">
+          <SnowEdge />
           {/* Washi tape accent on corner */}
           <div
             aria-hidden="true"

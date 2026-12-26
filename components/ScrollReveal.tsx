@@ -56,6 +56,7 @@ export function ScrollReveal({
   return (
     <div
       ref={domRef}
+      data-scroll-reveal=""
       className={`transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] will-change-transform ${className}`}
       style={{
         opacity: isVisible ? 1 : 0,
